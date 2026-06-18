@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iframe Demo</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.dialog {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 300px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 9999;
+}
+
+.dialog h3 {
+    margin-top: 0;
+}
+
+.dialog button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="dialog">
+    <h3>Security Test Page</h3>
+    <p>This is a demonstration overlay for testing purposes.</p>
+    <button onclick="alert('Demo button clicked')">
+        Demo Action
+    </button>
+</div>
+
+<iframe src="https://whereby/"></iframe>
+
+</body>
+</html>
